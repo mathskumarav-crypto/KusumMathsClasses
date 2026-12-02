@@ -1,361 +1,565 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#1769aa">
 
-    <title>Question 37 | Kusum Maths Classes</title>
+    <title>UPSC CSAT 2026 Question 37 – Kusum Maths Classes</title>
+    <meta name="description" content="UPSC CSAT 2026 Question 37 on relative speed and meetings of two runners on a circular track.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kusum Maths Classes">
 
-    <link rel="icon" type="image/png" href="../../logo.png">
+    <link rel="canonical" href="https://kusummaths.com/pyqs/2026/2026037.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="UPSC CSAT 2026 — Question 37">
+    <meta property="og:description" content="UPSC CSAT 2026 Question 37 on relative speed and meetings of two runners on a circular track.">
+    <meta property="og:image" content="https://kusummaths.com/logo.png">
+    <meta property="og:url" content="https://kusummaths.com/pyqs/2026/2026037.html">
+
+    <link rel="icon" href="../../logo.png">
     <link rel="stylesheet" href="../style.css">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <!-- KaTeX -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 
-    <!-- PDF Generator -->
-    <script defer src="../../scripts/pdf-generator.js"></script>
-
-    <!-- Google Ads Tag -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17701066141"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-
+        function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'AW-17701066141');
     </script>
 
-    <!-- Question Formatting -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Quiz",
+        "name": "UPSC CSAT 2026 Question 37",
+        "hasPart": {
+            "@type": "Question",
+            "name": "X and Y are two runners who run for the same duration of time on the same circular track. They started running at the same time in the same direction with uniform speeds. When X completed 7 rounds, Y did exactly 5. After completing 5 rounds, Y changed his direction and started running in the opposite direction with speed which is double of his earlier speed. On the other hand, X continued to run with the same speed. They stopped running when X completed exactly 21 rounds. How many times did X and Y meet after they had started and before they finally stopped?",
+            "text": "X and Y are two runners who run for the same duration of time on the same circular track. They started running at the same time in the same direction with uniform speeds. When X completed 7 rounds, Y did exactly 5. After completing 5 rounds, Y changed his direction and started running in the opposite direction with speed which is double of his earlier speed. On the other hand, X continued to run with the same speed. They stopped running when X completed exactly 21 rounds. How many times did X and Y meet after they had started and before they finally stopped?",
+            "suggestedAnswer": [
+                {
+                    "@type": "Answer",
+                    "text": "(a) 35"
+                },
+                {
+                    "@type": "Answer",
+                    "text": "(b) 34"
+                },
+                {
+                    "@type": "Answer",
+                    "text": "(c) 31"
+                },
+                {
+                    "@type": "Answer",
+                    "text": "(d) 29"
+                }
+            ]
+        }
+    }
+    </script>
+
     <style>
-        .questionBody.tag-h1 {
+        .questionBody p {
             text-align: justify;
             text-justify: inter-word;
-            line-height: 1.65;
+        }
+
+        .question-navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin: 22px 0;
+            padding: 14px 0;
+            border-top: 1px solid #e5e7eb;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .question-nav-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 10px 16px;
+            border-radius: 7px;
+            background: #1769aa;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .question-nav-btn:hover {
+            background: #0d4f85;
+            color: #fff;
+        }
+
+        #nextQuestion {
+            margin-left: auto;
+        }
+
+        /* options: no bullet points or numbers, only the (a) (b) (c) (d) labels */
+        .options-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .options-list .option {
+            list-style: none;
+            cursor: pointer;
+        }
+
+        .options-list .option::marker {
+            content: "";
+        }
+
+        .options-list .option.selected {
+            outline: 2px solid var(--blue);
+            background: rgba(40,110,220,.08);
+        }
+
+        .passage-heading {
+            text-align: center !important;
+            font-weight: 700;
+            margin: 22px 0 14px;
+        }
+
+        .question-instruction {
+            font-weight: 700;
+            margin-top: 14px;
+        }
+
+        /* KaTeX size matches the surrounding text */
+        .questionBody .katex {
+            font-size: 1.1em;
+        }
+
+        /* Numbered statements and options: label + text side by side */
+        .kq-stmts {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin: 14px 0 20px;
+        }
+
+        .kq-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 6px;
+            text-align: left;
+            line-height: 1.6;
+            position: static;
+        }
+
+        .kq-lab {
+            flex: 0 0 34px;
+            font-weight: 400;
+            position: static;
+            text-align: left;
+        }
+
+        .kq-stmts .kq-lab {
+            flex-basis: 26px;
+        }
+
+        /* Roman numeral labels (I. II. III.) need a little more room */
+        .kq-stmts .kq-lab.kq-lab-roman {
+            flex-basis: 2.4em;
+        }
+
+        /* lists inside a paragraph: (a) (b) (c) rows hang under their own text */
+        .kq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin: 8px 0 14px;
+        }
+
+        .kq-list .kq-lab {
+            flex: 0 0 2.6em;
+        }
+
+        /* wide display math scrolls inside the card instead of running past it */
+        .questionBody .katex-display {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            padding: 4px 0;
+        }
+
+        .questionBody .katex-display > .katex {
+            text-align: left;
+        }
+
+        /* table: one row per line, cells in columns */
+        .kq-table-wrap {
+            overflow-x: auto;
+            max-width: 100%;
+            margin: 14px 0 20px;
+        }
+
+        .kq-table {
+            border-collapse: collapse;
+            max-width: 100%;
+        }
+
+        .kq-table td,
+        .kq-table th {
+            border: 1px solid #1f2937;
+            padding: 6px 12px;
+            text-align: center;
+        }
+
+        .kq-table th {
+            font-weight: 700;
+        }
+
+        .kq-table td:first-child,
+        .kq-table th:first-child {
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        /* text made normal weight inside bold text */
+        .fw-normal {
+            font-weight: 400;
+        }
+
+        /* labelled rows, e.g. "Statement :" / "Conclusion-I :" */
+        .kq-stmts .kq-lab-text {
+            flex: 0 0 7.5em;
+            font-style: italic;
+        }
+
+        .kq-txt {
+            flex: 1 1 auto;
+            min-width: 0;
+            overflow-wrap: break-word;
+            text-align: left;
+            position: static;
+        }
+
+        @media (max-width: 480px) {
+            .kq-lab {
+                flex-basis: 30px;
+            }
+
+            .kq-stmts .kq-lab {
+                flex-basis: 22px;
+            }
+
+            .kq-stmts .kq-lab-text {
+                flex-basis: 6.5em;
+            }
+
+            .question-nav-btn {
+                padding: 9px 11px;
+                font-size: 12px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <!-- Top Strip -->
-    <div class="top-strip">
-        <strong>UPSC CSAT 2027</strong>
-        &nbsp;·&nbsp; UPSC CSAT Practice Sets
+<!-- TOP STRIP -->
+<div class="top-strip">
+    <strong>UPSC CSAT 2026</strong> · UPSC CSAT Practice Sets
+</div>
+
+<!-- HEADER / NAVIGATION BAR -->
+<header>
+    <div class="container navbar">
+
+        <a class="logo" href="../../index.html">
+            <img src="../../logo.png" alt="Kusum Maths Classes Logo" class="logo-img">
+            <span>
+                KUSUM MATHS CLASSES
+                <small>LEARN · PRACTISE · SUCCEED</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-expanded="false"
+                aria-label="Toggle Navigation Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="../../index.html">Home</a>
+            <a href="../../courses.html">Courses</a>
+            <a href="../../study-material.html">Study Material</a>
+            <a href="../../pyqs.html">PYQs</a>
+        </nav>
+
     </div>
+</header>
 
-    <!-- Header -->
-    <header>
-        <div class="container navbar">
+<!-- MAIN CONTENT -->
+<main class="content-wrap">
+    <div class="container">
 
-            <a class="logo" href="../../index.html">
-                <img src="../../logo.png" alt="Logo" class="logo-img">
+        <div class="card">
 
-                <span>
-                    KUSUM MATHS CLASSES
-                    <small>LEARN · PRACTISE · SUCCEED</small>
-                </span>
-            </a>
-
-            <button class="menu-toggle" id="menu-toggle" aria-expanded="false">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-
-            <nav class="nav-links" id="nav-links">
-                <a href="../../index.html">Home</a>
-                <a href="../../courses.html">Courses</a>
-                <a href="../../study-material.html">Study Material</a>
-                <a href="../../pyqs.html">PYQs</a>
-            </nav>
-
-        </div>
-    </header>
-
-    <!-- Main Content -->
-    <div class="content-wrap">
-        <div class="container">
-
-            <!-- Question Card -->
-            <div class="card" data-correct="">
-
-                <!-- Breadcrumbs -->
+            <!-- BREADCRUMB -->
+            <nav aria-label="Breadcrumb">
                 <ul class="breadcrumbs">
                     <li><a href="../../index.html">Home</a></li>
                     <li><a href="../../courses.html">UPSC CSAT</a></li>
                     <li><a href="../../study-material.html">CSAT Practice</a></li>
                 </ul>
+            </nav>
 
-                <div class="questionBody">
+            <article class="questionBody">
 
-                    <!-- Question Heading -->
-                    <div class="question__header">
+                <!-- QUESTION HEADER -->
+                <div class="question__header">
 
-                        <h2 class="question_heading">
-                            Question 37
-                        </h2>
-
-                        <button type="button" class="share-btn" onclick="shareQuestion(this)">
-                            <i class="fa-solid fa-share-nodes"></i>
-                            <span>Share</span>
-                        </button>
-
-                    </div>
-
-                    <!-- Question -->
-                    <h1 class="questionBody tag-h1">
-                        <span>
-                            X and Y are two runners who run for the same duration
-                            of time on the same circular track. They started
-                            running at the same time in the same direction with
-                            uniform speeds. When X completed 7 rounds, Y did
-                            exactly 5. After completing 5 rounds, Y changed his
-                            direction and started running in the opposite
-                            direction with speed which is double of his earlier
-                            speed. On the other hand, X continued to run with
-                            the same speed. They stopped running when X
-                            completed exactly 21 rounds. How many times did X
-                            and Y meet after they had started and before they
-                            finally stopped?
-                        </span>
+                    <h1 class="question_heading">
+                        UPSC CSAT 2026 — Question 37
                     </h1>
 
-                    <!-- Options -->
-                    <div class="options">
-                        <ul class="options-list">
+                    <button type="button"
+                            class="share-btn"
+                            onclick="shareQuestion(this)"
+                            aria-label="Share this question">
+                        <i class="fa-solid fa-share-nodes"></i>
+                        <span>Share</span>
+                    </button>
 
-                            <li class="option" data-option="a">
-                                <strong>(a)</strong>
-                                <span>35</span>
-                            </li>
+                </div>
 
-                            <li class="option" data-option="b">
-                                <strong>(b)</strong>
-                                <span>34</span>
-                            </li>
+                <!-- QUESTION 37 -->
+                <p>
+                    X and Y are two runners who run for the same duration of time on the same circular
+                    track. They started running at the same time in the same direction with uniform speeds. When X completed
+                    7 rounds, Y did exactly 5. After completing 5 rounds, Y changed his direction and started running in
+                    the opposite direction with speed which is double of his earlier speed. On the other hand, X continued
+                    to run with the same speed. They stopped running when X completed exactly 21 rounds. How many times
+                    did X and Y meet after they had started and before they finally stopped?
+                </p>
 
-                            <li class="option" data-option="c">
-                                <strong>(c)</strong>
-                                <span>31</span>
-                            </li>
+                <!-- OPTIONS -->
+                <ul class="options-list">
 
-                            <li class="option" data-option="d">
-                                <strong>(d)</strong>
-                                <span>29</span>
-                            </li>
+                    <li class="option" data-option="a">
+                        <div class="kq-row">
+                            <div class="kq-lab">(a)</div>
+                            <div class="kq-txt">35</div>
+                        </div>
+                    </li>
 
-                        </ul>
-                    </div>
+                    <li class="option" data-option="b">
+                        <div class="kq-row">
+                            <div class="kq-lab">(b)</div>
+                            <div class="kq-txt">34</div>
+                        </div>
+                    </li>
 
-                    <!-- Practice Question Box -->
-                    <div class="pure-g pure-u-1">
-                        <div class="pyp-box pure-g">
+                    <li class="option" data-option="c">
+                        <div class="kq-row">
+                            <div class="kq-lab">(c)</div>
+                            <div class="kq-txt">31</div>
+                        </div>
+                    </li>
 
-                            <div>
-                                <div class="pyp-heading">
-                                    Practice question
-                                </div>
+                    <li class="option" data-option="d">
+                        <div class="kq-row">
+                            <div class="kq-lab">(d)</div>
+                            <div class="kq-txt">29</div>
+                        </div>
+                    </li>
 
-                                <div class="pyp-title">
-                                    UPSC CSAT — Practice Set
-                                </div>
+                </ul>
+
+                <!-- QUESTION NAVIGATION -->
+                <div class="question-navigation">
+
+                    <a href="2026036.html"
+                       class="question-nav-btn"
+                       id="prevQuestion">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        Previous Question
+                    </a>
+
+                    <a href="2026038.html"
+                       class="question-nav-btn"
+                       id="nextQuestion">
+                        Next Question
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+                <!-- BOTTOM PRACTICE BAR -->
+                <div class="pure-g pure-u-1">
+
+                    <div class="pyp-box pure-g">
+
+                        <div>
+                            <h2 class="pyp-heading">Practice question</h2>
+                            <div class="pyp-title">
+                                UPSC CSAT — Practice Set 2026
                             </div>
+                        </div>
 
-                            <div class="pyp-bottom-bar">
+                        <div class="pyp-bottom-bar">
 
-                                <div class="pyp-left-buttons">
+                            <div class="pyp-left-buttons">
 
-                                    <a href="#" target="_blank" class="attempt-test-link">
-                                        Attempt Online
-                                    </a>
+                                <a href="2026037.html#"
+                                   class="attempt-test-link"
+                                   aria-label="Attempt this test online">
+                                    Attempt Online
+                                </a>
 
-                                    <button type="button"
+                                <button type="button"
                                         class="solpdf-download-link active"
                                         onclick="downloadQuestionPDF(this)">
-
-                                        <svg width="12" height="12" viewBox="0 0 20 20"
-                                            xmlns="http://www.w3.org/2000/svg">
-                                            <g fill-rule="evenodd">
-                                                <path d="M10 14c.3 0 .5-.1.7-.3L16.4 8 15 6.6l-4 4V2H9v8.6l-4-4L3.6 8l5.7 5.7c.2.2.4.3.7.3z"></path>
-                                                <path d="M16 16H4v-3H2v4c0 .6.4 1 1 1h14c.6 0 1-.4 1-1v-4h-2v3z"></path>
-                                            </g>
-                                        </svg>
-
-                                        Download Solution PDF
-                                    </button>
-
-                                </div>
-
-                                <button type="button" class="view-answer-btn">
-                                    <i class="fa-regular fa-eye"></i>
-                                    View Answer
+                                    Download Solution PDF
                                 </button>
 
                             </div>
-                        </div>
-                    </div>
 
-                    <!-- Answer Section -->
-                    <div class="answer-section">
-                        <strong>Answer Explanation:</strong>
+                        </div>
+
                     </div>
 
                 </div>
-            </div>
+
+                <!-- WHATSAPP CONTACT -->
+                <div class="question-contact">
+                    <p>
+                        Have a doubt regarding this question?
+                        <a href="https://wa.me/917011904551?text=I%20have%20a%20doubt%20regarding%20UPSC%20CSAT%202026%20Question%2037."
+                           target="_blank"
+                           rel="noopener">
+                            Ask on WhatsApp
+                        </a>
+                    </p>
+                </div>
+
+            </article>
 
         </div>
+
     </div>
+</main>
 
-    <!-- WhatsApp Floating Button -->
-    <a class="floating-whatsapp"
-       href="https://wa.me/917011904551?text=Hello!%20I%20have%20a%20doubt%20regarding%20Question%2037."
-       target="_blank"
-       rel="noopener"
-       aria-label="Chat on WhatsApp">
-
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
-
-    <!-- Footer -->
-    <footer>
-        © 2027 Kusum Maths Classes
-        &nbsp;·&nbsp; Developed by
+<!-- FOOTER -->
+<footer>
+    <p>
+        © 2026 Kusum Maths Classes · Developed by
         <a href="../../faisal-rasheed.html">Faisal Rasheed</a>
-    </footer>
+    </p>
+</footer>
 
-    <!-- Page Scripts -->
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
+<!-- PDF GENERATOR -->
+<script src="../../scripts/pdf-generator.js"></script>
 
-            // KaTeX Rendering
-            if (typeof renderMathInElement === "function") {
-                renderMathInElement(document.body, {
-                    delimiters: [
-                        { left: "$$", right: "$$", display: true },
-                        { left: "$", right: "$", display: false },
-                        { left: "\\(", right: "\\)", display: false },
-                        { left: "\\[", right: "\\]", display: true }
-                    ],
-                    throwOnError: false
-                });
-            }
+<script>
+document.addEventListener("DOMContentLoaded", function() {
 
-            // Question Card Functionality
-            document.querySelectorAll(".card").forEach(function (card) {
+    /* KaTeX rendering */
+    if (typeof renderMathInElement === "function") {
+        renderMathInElement(document.querySelector(".questionBody"), {
+            delimiters: [
+                {left: "\\(", right: "\\)", display: false},
+                {left: "\\[", right: "\\]", display: true},
+                {left: "$$", right: "$$", display: true},
+                {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+                {left: "\\begin{align}", right: "\\end{align}", display: true},
+                {left: "$", right: "$", display: false}
+            ],
+            macros: {"\\frac": "\\dfrac{#1}{#2}"},
+            throwOnError: false
+        });
+    }
 
-                const correct = card.getAttribute("data-correct");
-                const opts = card.querySelectorAll(".option");
-                const ans = card.querySelector(".answer-section");
-                const btn = card.querySelector(".view-answer-btn");
+    /* Option selection */
+    document.querySelectorAll(".option").forEach(function(option) {
 
-                // View / Hide Answer
-                btn.addEventListener("click", function () {
+        option.addEventListener("click", function() {
 
-                    ans.classList.toggle("show");
-
-                    btn.innerHTML = ans.classList.contains("show")
-                        ? '<i class="fa-regular fa-eye-slash"></i> Hide Answer'
-                        : '<i class="fa-regular fa-eye"></i> View Answer';
-
-                });
-
-                // Option Selection
-                opts.forEach(function (opt) {
-
-                    opt.addEventListener("click", function () {
-
-                        if (card.classList.contains("answered")) return;
-
-                        card.classList.add("answered");
-
-                        const selected = this.getAttribute("data-option");
-
-                        opts.forEach(function (item) {
-
-                            item.style.pointerEvents = "none";
-
-                            if (
-                                correct &&
-                                item.getAttribute("data-option") === correct
-                            ) {
-                                item.classList.add("correct");
-                            }
-
-                        });
-
-                        if (correct && selected !== correct) {
-                            this.classList.add("incorrect");
-                        }
-
-                        ans.classList.add("show");
-
-                        btn.innerHTML =
-                            '<i class="fa-regular fa-eye-slash"></i> Hide Answer';
-
-                    });
-
-                });
-
+            document.querySelectorAll(".option").forEach(function(item) {
+                item.classList.remove("selected");
             });
 
-            // Mobile Navigation
-            const toggle = document.getElementById("menu-toggle");
-            const nav = document.getElementById("nav-links");
-
-            toggle.addEventListener("click", function () {
-
-                const open = nav.classList.toggle("active");
-
-                toggle.setAttribute("aria-expanded", String(open));
-
-                toggle.innerHTML = open
-                    ? '<i class="fa-solid fa-xmark"></i>'
-                    : '<i class="fa-solid fa-bars"></i>';
-
-            });
+            this.classList.add("selected");
 
         });
 
-        // Share Question
-        function shareQuestion(button) {
+    });
 
-            const h = button.closest(".card").querySelector(".question_heading");
-            const title = h.textContent + " | Kusum Maths Classes";
+    /* Mobile navigation */
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
 
-            if (navigator.share) {
+    if (menuToggle && navLinks) {
 
-                navigator.share({
-                    title: title,
-                    url: location.href
-                }).catch(function () {});
+        menuToggle.addEventListener("click", function() {
 
-            } else if (navigator.clipboard) {
+            navLinks.classList.toggle("active");
 
-                navigator.clipboard.writeText(location.href).then(function () {
-                    alert("Link copied to clipboard!");
-                });
+            const expanded =
+                this.getAttribute("aria-expanded") === "true";
 
-            } else {
+            this.setAttribute("aria-expanded", String(!expanded));
 
-                prompt("Copy this page link:", location.href);
+        });
 
-            }
+    }
 
-        }
-    </script>
+});
+
+/* Share question */
+function shareQuestion(button) {
+
+    const shareData = {
+        title: "UPSC CSAT 2026 — Question 37",
+        text: "Practise UPSC CSAT 2026 Question 37 on Kusum Maths Classes.",
+        url: window.location.href
+    };
+
+    if (navigator.share) {
+
+        navigator.share(shareData).catch(function(error) {
+            console.log("Sharing cancelled:", error);
+        });
+
+    } else if (navigator.clipboard) {
+
+        navigator.clipboard.writeText(window.location.href).then(function() {
+
+            const original = button.innerHTML;
+
+            button.innerHTML =
+                '<i class="fa-solid fa-check"></i><span>Copied</span>';
+
+            setTimeout(function() {
+                button.innerHTML = original;
+            }, 1800);
+
+        });
+
+    }
+
+}
+</script>
 
 </body>
 </html>
