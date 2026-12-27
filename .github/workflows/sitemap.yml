@@ -1,0 +1,61 @@
+name: Auto-Generate sitemap.xml
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate sitemap.xml and robots.txt
+        run: |
+          python3 - <<'EOF'
+          import datetime, pathlib
+
+          DOMAIN = "https://kusummathsclasses.com"
+          today = datetime.date.today().isoformat()
+          skip = {"404.html", "pyq-generator-seo.html"}
+
+          urls = []
+          for f in sorted(pathlib.Path(".").rglob("*.html")):
+              if f.name in skip or any(part.startswith(".") for part in f.parts):
+                  continue
+              rel = f.as_posix()
+              url = f"{DOMAIN}/" if rel == "index.html" else f"{DOMAIN}/{rel}"
+              urls.append(
+                  f"  <url>\n"
+                  f"    <loc>{url}</loc>\n"
+                  f"    <lastmod>{today}</lastmod>\n"
+                  f"  </url>"
+              )
+
+          xml = (
+              '<?xml version="1.0" encoding="UTF-8"?>\n'
+              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+              + "\n".join(urls)
+              + "\n</urlset>\n"
+          )
+          pathlib.Path("sitemap.xml").write_text(xml, encoding="utf-8")
+          pathlib.Path("robots.txt").write_text(
+              f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n",
+              encoding="utf-8",
+          )
+          print(f"Generated sitemap.xml with {len(urls)} URLs")
+          EOF
+
+      - name: Commit sitemap.xml and robots.txt
+        run: |
+          if [ -n "$(git status --porcelain sitemap.xml robots.txt)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add sitemap.xml robots.txt
+            git commit -m "chore: update sitemap.xml and robots.txt"
+            git push
+          fi
